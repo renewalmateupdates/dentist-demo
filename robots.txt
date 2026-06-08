@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mapleandbirchdental.example.com/sitemap.xml

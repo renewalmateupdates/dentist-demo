@@ -1,0 +1,58 @@
+# Maple & Birch Family Dentistry
+
+> Demo site built by Storefront Studio, a Gilgamesh Enterprise service. Not a real business. Contact: gilgameshenterprise.com
+
+## What This Site Demonstrates
+A full-featured local dentist website built for Storefront Studio's portfolio. Conversion-focused, mobile-first, fast-loading static HTML/CSS/JS deployed to Vercel. No CMS, no framework overhead.
+
+## The Practice (Fictional)
+- **Name:** Maple & Birch Family Dentistry
+- **Tagline:** Modern, gentle dental care for the whole family
+- **Doctor:** Dr. Sarah Whitmore, DDS
+- **Address:** 482 Hollyhock Lane, Suite 2, Brookhaven, IN 47999
+- **Phone:** (555) 248-3300
+- **Email:** hello@mapleandbirchdental.com
+- **Hours:** Mon–Thu 8am–5pm, Fri 8am–1pm, Closed Sat–Sun
+- **Insurance:** Delta Dental, MetLife, Cigna, Aetna, United Concordia, Guardian, Humana, and more
+- **Staff:** Dr. Sarah Whitmore (DDS), Jamie Colton (Lead Hygienist), Marcus Webb (Front Desk), Priya Nair (Dental Assistant)
+
+## Services
+- Preventive care (cleanings, exams, X-rays, fluoride, sealants)
+- Restorative (fillings, crowns, root canals, bridges)
+- Cosmetic dentistry (veneers, bonding, contouring, smile makeovers, gum recontouring)
+- Teeth whitening (in-office 1-hour / custom take-home trays)
+- Emergency dental care (same-day slots available)
+- Pediatric dentistry (age 1 through teens)
+
+## Service Area
+Brookhaven IN 47999 (primary), Cedar Mills IN 47971, Pinewood IN 47988, Mill Creek IN 47962, Hartfield IN 47955, Ashgrove IN 47977
+
+## Site Pages
+- index.html — Homepage (hero, services grid, testimonials, trust signals, map)
+- about.html — Dr. Whitmore profile, team, philosophy
+- services.html — All services overview
+- cosmetic-dentistry.html — Veneers, bonding, contouring, smile makeovers
+- teeth-whitening.html — In-office and take-home options
+- emergency-dental-care.html — Emergency types, what to do, call CTA
+- pediatric-dentistry.html — Age-by-age guide, kids services
+- new-patients.html — First visit walkthrough, insurance info, what to bring
+- smile-gallery.html — Before/after showcase (CSS visual placeholders)
+- service-area.html — Communities served with local schema
+- faq.html — 8 FAQ items with FAQPage JSON-LD schema
+- blog.html — Blog index
+- blog-post-1.html — How Often Should You Get a Dental Cleaning?
+- blog-post-2.html — Signs You Might Need a Root Canal
+- blog-post-3.html — Kids and Cavities: A Parent's Guide
+- contact.html — Appointment form, hours, map placeholder
+
+## Tech Stack
+Static HTML, CSS custom properties design system, vanilla JS (nav, accordion). Deployed via Vercel (vercel.json with cleanUrls). Schema.org JSON-LD: Dentist, FAQPage, Article. No dependencies, no build step.
+
+## Design System
+- Teal (#0E7C86), Coral (#F2895A), Navy (#123241), Sky (#EAF6F7)
+- Fonts: Fraunces (headings), Inter (body)
+- Mobile-first responsive, sticky bottom CTA bar on mobile
+- Emergency pages use coral-dark (#8b2c0e) for urgency
+
+## Built by Storefront Studio
+Storefront Studio is a web design service by Gilgamesh Enterprise LLC, offering conversion-focused local business websites starting at $2,800. Learn more at gilgameshenterprise.com.
